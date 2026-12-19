@@ -1,0 +1,24 @@
+[project]
+name = "news-feeds"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Dharma", email = "puttudharmendra@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "curl-cffi>=0.17.1",
+    "fastapi>=0.168.0",
+    "feedparser>=6.0.14",
+    "openpyxl>=3.1.5",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[project.scripts]
+news-feeds = "news_feeds:main"
+news-excel = "news_feeds.excel:main"
+
+[build-system]
+requires = ["uv_build>=0.10.0,<0.11.0"]
+build-backend = "uv_build"
